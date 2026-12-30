@@ -1,0 +1,20 @@
+
+URL перед регистрацией: https://stellarburgers.education-services.ru/register
+
+Ожидаем исчезновения модального overlay...
+Overlay исчез.
+
+URL после регистрации: https://stellarburgers.education-services.ru/login
+
+Результат регистрации:
+Текущий URL: https://stellarburgers.education-services.ru/login
+Текст страницы: Конструктор
+Лента Заказов
+Личный Кабинет
+Вход
+Email
+Пароль
+Войти
+Вы — новый пользователь? Зарегистрироваться
+Забыли пароль? Восстановить пароль
+Текущий URL после ожидания: https://stellarburgers.education-services.ru/login

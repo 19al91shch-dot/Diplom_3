@@ -1,0 +1,5 @@
+
+URL перед регистрацией: https://stellarburgers.education-services.ru/register
+
+Ожидаем исчезновения модального overlay...
+Overlay исчез.
