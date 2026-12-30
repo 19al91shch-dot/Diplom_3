@@ -1,0 +1,455 @@
+
+URL перед регистрацией: https://stellarburgers.education-services.ru/register
+
+Ожидаем исчезновения модального overlay...
+Overlay исчез.
+
+URL после регистрации: https://stellarburgers.education-services.ru/login
+
+Результат регистрации:
+Текущий URL: https://stellarburgers.education-services.ru/login
+Текст страницы: Конструктор
+Лента Заказов
+Личный Кабинет
+Вход
+Email
+Пароль
+Войти
+Вы — новый пользователь? Зарегистрироваться
+Забыли пароль? Восстановить пароль
+Текущий URL после ожидания: https://stellarburgers.education-services.ru/login
+
+Текущий URL: https://stellarburgers.education-services.ru/feed
+
+Текст страницы ленты заказов: Конструктор
+Лента Заказов
+Личный Кабинет
+Лента заказов
+#07888
+Сегодня, в 01:51 i-GMT+3
+Краторный бургер
+1255
+#07887
+Сегодня, в 01:48 i-GMT+3
+Краторный бургер
+1255
+#07886
+Вчера, в 09:32 i-GMT+3
+Краторный бургер
+1255
+#07885
+Вчера, в 09:32 i-GMT+3
+Краторный бургер
+1255
+#07884
+Вчера, в 09:31 i-GMT+3
+Краторный бургер
+1255
+#07883
+Вчера, в 09:31 i-GMT+3
+Краторный бургер
+1255
+#07882
+Вчера, в 09:31 i-GMT+3
+Краторный бургер
+1255
+#07881
+Вчера, в 09:31 i-GMT+3
+Краторный бургер
+1255
+#07880
+Вчера, в 09:31 i-GMT+3
+Краторный space бургер
+1335
+#07879
+Вчера, в 09:29 i-GMT+3
+Краторный space бургер
+1335
+#07878
+Вчера, в 09:22 i-GMT+3
+Краторный space бургер
+1335
+#07877
+Вчера, в 09:13 i-GMT+3
+Краторный бургер
+1255
+#07876
+Вчера, в 09:13 i-GMT+3
+Краторный бургер
+1255
+#07875
+Вчера, в 09:12 i-GMT+3
+Краторный бургер
+1255
+#07874
+Вчера, в 09:12 i-GMT+3
+Краторный бургер
+1255
+#07873
+Вчера, в 09:12 i-GMT+3
+Краторный бургер
+1255
+#07872
+Вчера, в 09:12 i-GMT+3
+Краторный бургер
+1255
+#07871
+Вчера, в 09:12 i-GMT+3
+Краторный бургер
+1255
+#07870
+Вчера, в 09:12 i-GMT+3
+Краторный бургер
+1255
+#07869
+Вчера, в 09:12 i-GMT+3
+Краторный бургер
+1255
+#07868
+Вчера, в 09:12 i-GMT+3
+Краторный бургер
+1255
+#07867
+Вчера, в 09:11 i-GMT+3
+Краторный бургер
+1255
+#07866
+Вчера, в 09:11 i-GMT+3
+Краторный бургер
+1255
+#07865
+Вчера, в 09:11 i-GMT+3
+Краторный бургер
+1255
+#07864
+Вчера, в 09:11 i-GMT+3
+Краторный бургер
+1255
+#07863
+Вчера, в 09:11 i-GMT+3
+Краторный бургер
+1255
+#07862
+Вчера, в 09:11 i-GMT+3
+Краторный бургер
+1255
+#07861
+Вчера, в 09:11 i-GMT+3
+Краторный бургер
+1255
+#07860
+Вчера, в 09:11 i-GMT+3
+Краторный бургер
+1255
+#07859
+Вчера, в 09:10 i-GMT+3
+Краторный бургер
+1255
+#07858
+Вчера, в 09:10 i-GMT+3
+Краторный бургер
+1255
+#07857
+Вчера, в 09:10 i-GMT+3
+Краторный бургер
+1255
+#07856
+Вчера, в 09:10 i-GMT+3
+Краторный бургер
+1255
+#07855
+Вчера, в 09:07 i-GMT+3
+Краторный бургер
+1255
+#07854
+Вчера, в 09:07 i-GMT+3
+Краторный бургер
+1255
+#07853
+Вчера, в 09:07 i-GMT+3
+Краторный бургер
+1255
+#07852
+Вчера, в 09:07 i-GMT+3
+Краторный бургер
+1255
+#07851
+Вчера, в 09:07 i-GMT+3
+Краторный бургер
+1255
+#07850
+Вчера, в 09:07 i-GMT+3
+Краторный бургер
+1255
+#07849
+Вчера, в 09:06 i-GMT+3
+Краторный бургер
+1255
+#07848
+Вчера, в 09:06 i-GMT+3
+Краторный бургер
+1255
+#07847
+Вчера, в 09:06 i-GMT+3
+Краторный бургер
+1255
+#07846
+Вчера, в 09:06 i-GMT+3
+Краторный бургер
+1255
+#07845
+Вчера, в 09:06 i-GMT+3
+Краторный бургер
+1255
+#07844
+Вчера, в 09:06 i-GMT+3
+Краторный бургер
+1255
+#07843
+Вчера, в 09:06 i-GMT+3
+Краторный бургер
+1255
+#07842
+Вчера, в 09:06 i-GMT+3
+Краторный бургер
+1255
+#07841
+Вчера, в 09:05 i-GMT+3
+Краторный бургер
+1255
+#07840
+Вчера, в 09:05 i-GMT+3
+Краторный бургер
+1255
+#07839
+Вчера, в 09:05 i-GMT+3
+Краторный бургер
+1255
+Готовы:
+В работе:
+07888
+07887
+07886
+07885
+07884
+Все текущие заказы готовы!
+Выполнено за все время:
+7507
+Выполнено за сегодня:
+80
+
+Все найденные элементы p:
+Текст: Конструктор | Класс: AppHeader_header__linkText__3q_va ml-2
+Текст: Лента Заказов | Класс: AppHeader_header__linkText__3q_va ml-2
+Текст: Личный Кабинет | Класс: AppHeader_header__linkText__3q_va ml-2
+Текст: #07888 | Класс: text text_type_digits-default
+Текст: Сегодня, в 01:51 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07887 | Класс: text text_type_digits-default
+Текст: Сегодня, в 01:48 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07886 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:32 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07885 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:32 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07884 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:31 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07883 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:31 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07882 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:31 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07881 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:31 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07880 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:31 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1335 | Класс: text text_type_digits-default mr-2
+Текст: #07879 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:29 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1335 | Класс: text text_type_digits-default mr-2
+Текст: #07878 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:22 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1335 | Класс: text text_type_digits-default mr-2
+Текст: #07877 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:13 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07876 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:13 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07875 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:12 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07874 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:12 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07873 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:12 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07872 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:12 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07871 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:12 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07870 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:12 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07869 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:12 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07868 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:12 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07867 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:11 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07866 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:11 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07865 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:11 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07864 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:11 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07863 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:11 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07862 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:11 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07861 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:11 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07860 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:11 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07859 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:10 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07858 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:10 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07857 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:10 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07856 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:10 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07855 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:07 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07854 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:07 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07853 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:07 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07852 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:07 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07851 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:07 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07850 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:07 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07849 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:06 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07848 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:06 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07847 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:06 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07846 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:06 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07845 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:06 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07844 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:06 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07843 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:06 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07842 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:06 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07841 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:05 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07840 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:05 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: #07839 | Класс: text text_type_digits-default
+Текст: Вчера, в 09:05 i-GMT+3 | Класс: text text_type_main-default text_color_inactive
+Текст:  | Класс: OrderHistory_hidden__1LtCd text text_type_main-small mb-7
+Текст: 1255 | Класс: text text_type_digits-default mr-2
+Текст: Готовы: | Класс: text text_type_main-medium
+Текст: В работе: | Класс: text text_type_main-medium
+Текст: Выполнено за все время: | Класс: text text_type_main-medium
+Текст: 7507 | Класс: OrderFeed_number__2MbrQ text text_type_digits-large
+Текст: Выполнено за сегодня: | Класс: text text_type_main-medium
+Текст: 80 | Класс: OrderFeed_number__2MbrQ text text_type_digits-large
+Текст:  | Класс: undefined text text_type_main-medium mb-15
+Текст:  | Класс: undefined text text_type_main-small mb-2
+Текст:  | Класс: undefined text text_type_main-default text_color_inactive
+
+Найдено элементов статистики: 2
